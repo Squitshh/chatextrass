@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "chatextras",
+	"version": "${version}",
+	"name": "ChatExtras",
+	"description": "Just a mod to simplyfy chat and make it more beautiful!",
+	"authors": [
+		"Squitsh"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/chatextras/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.chatextras.ChatExtras"
+		],
+		"fabric-datagen": [
+			"net.chatextras.ChatExtrasDataGenerator"
+		],
+		"client": [
+			"net.chatextras.ChatExtrasClient"
+		]
+	},
+	"mixins": [
+		"chatextras.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
